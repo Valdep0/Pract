@@ -1,0 +1,14 @@
+F:\visual studio\с#\tema2\tema2\obj\Debug\net8.0\tema2.GeneratedMSBuildEditorConfig.editorconfig
+F:\visual studio\с#\tema2\tema2\obj\Debug\net8.0\tema2.AssemblyInfoInputs.cache
+F:\visual studio\с#\tema2\tema2\obj\Debug\net8.0\tema2.AssemblyInfo.cs
+F:\visual studio\с#\tema2\tema2\obj\Debug\net8.0\tema2.csproj.CoreCompileInputs.cache
+F:\visual studio\с#\tema2\tema2\bin\Debug\net8.0\tema2.exe
+F:\visual studio\с#\tema2\tema2\bin\Debug\net8.0\tema2.deps.json
+F:\visual studio\с#\tema2\tema2\bin\Debug\net8.0\tema2.runtimeconfig.json
+F:\visual studio\с#\tema2\tema2\bin\Debug\net8.0\tema2.dll
+F:\visual studio\с#\tema2\tema2\bin\Debug\net8.0\tema2.pdb
+F:\visual studio\с#\tema2\tema2\obj\Debug\net8.0\tema2.dll
+F:\visual studio\с#\tema2\tema2\obj\Debug\net8.0\refint\tema2.dll
+F:\visual studio\с#\tema2\tema2\obj\Debug\net8.0\tema2.pdb
+F:\visual studio\с#\tema2\tema2\obj\Debug\net8.0\tema2.genruntimeconfig.cache
+F:\visual studio\с#\tema2\tema2\obj\Debug\net8.0\ref\tema2.dll
